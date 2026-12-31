@@ -2,3 +2,4 @@ id,time_utc,magnitude,place,longitude,latitude,depth_km,url
 us7000u9d2,2026-12-30T13:08:41Z,6,"50 km WNW of San Antonio de los Cobres, Argentina",-66.7402,-23.9806,186.875,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2
 us7000u9f6,2026-12-30T20:25:18Z,5.4,"62 km NNE of Hihifo, Tonga",-173.6792,-15.3972,105.919,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6
 us7000u9ey,2026-12-30T19:56:50Z,5.1,South Indian Ocean,88.2862,-12.6749,10,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey
+us7000u9ec,2026-12-30T18:23:02Z,4.8,"232 km ENE of Neiafu, Tonga",-172.0961,-17.577,10,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ec
