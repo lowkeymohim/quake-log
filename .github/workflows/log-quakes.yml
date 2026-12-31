@@ -1,0 +1,36 @@
+name: Log earthquakes
+
+on:
+  schedule:
+    # Every 4 hours: 6 runs x 4 commits = 24 a day, so 3 runs are enough for 10+.
+    - cron: "17 1,5,9,13,17,21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: log-quakes
+
+jobs:
+  log:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      COMMITS_PER_RUN: "4"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Commit as the repository owner
+        env:
+          OWNER: ${{ github.repository_owner }}
+          OWNER_ID: ${{ github.repository_owner_id }}
+        run: |
+          git config user.name "$OWNER"
+          git config user.email "${OWNER_ID}+${OWNER}@users.noreply.github.com"
+      - name: Log new events
+        run: python3 scripts/log_quakes.py
+      - name: Push
+        if: ${{ !cancelled() }}
+        run: |
+          git pull --rebase
+          git push
