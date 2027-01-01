@@ -2,3 +2,4 @@ id,time_utc,magnitude,place,longitude,latitude,depth_km,url
 us7000u9qg,2027-01-01T06:44:49Z,5.1,Macquarie Island region,157.412,-57.3748,10,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qg
 us7000u9qi,2027-01-01T06:54:15Z,5,southeast of the Loyalty Islands,172.7618,-22.9587,10,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qi
 us7000u9qy,2027-01-01T08:21:52Z,4.6,"257 km WNW of Houma, Tonga",-177.6007,-20.3165,483.218,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qy
+us7000u9qv,2027-01-01T07:57:01Z,4.5,"297 km ESE of Katobu, Indonesia",125.3039,-5.5896,9.654,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qv
